@@ -23,8 +23,8 @@ The skills are written in Russian, the language of the Onda product.
   recipient. The skills forbid asking for the key in chat and printing it in
   answers, logs or commands.
 - The skills use no MCP server, hooks, commands, scripts or other executable
-  parts. The separate [`hermes/`](hermes/README.md) package connects the Onda MCP
-  server for Hermes Agent; besides its manifest it holds only `mcp.json`.
+  parts. The separate [Hermes](hermes/README.md) and [Rakazo](rakazo/README.md)
+  packages connect the hosted Onda MCP server through OAuth.
 
 ## Requirements and costs
 

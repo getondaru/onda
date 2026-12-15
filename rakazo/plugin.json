@@ -1,0 +1,14 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "onda",
+  "version": "1.0.0",
+  "description": "Find breakout posts from Instagram, YouTube and TikTok creators you track in Onda. Compare views with follower counts and open the original posts. Sign in with an emailed code, no API key needed. Reading available results uses no units. Adding creators, running new collections and transcribing Instagram videos require an active paid plan.",
+  "author": {
+    "name": "Onda",
+    "url": "https://getonda.ru"
+  },
+  "homepage": "https://getonda.ru",
+  "repository": "https://github.com/getondaru/onda",
+  "license": "MIT-0",
+  "keywords": ["onda", "getonda", "mcp", "instagram", "youtube", "tiktok"]
+}
